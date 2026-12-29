@@ -1,30 +1,73 @@
-# Hi, I'm Aditi 👋  
-💻 Full Stack Developer | Java | Typescript | Node.js | Spring Boot | SQL  
+# Hi, I'm Aditi 👋
 
-## 🚀 About Me  
-I’m a passionate software developer who loves building web applications that solve real-world problems.  
-Currently working as an Associate Software Engineer at Eurofins IT.
+💻 **Software Developer | Java | Spring Boot | React | TypeScript | SQL**
+
+## 🚀 About Me
+
+I'm a Software Developer with experience in full-stack development, backend engineering, and application development.
+
+Currently working as an **Associate Software Engineer at Eurofins IT**, with a focus on building reliable applications and developing my expertise in Java Full Stack Development.
+
+- 💡 Interested in backend engineering and scalable application architecture.
+- 🔧 Experienced in REST API development, authentication, and database integration.
+- 🌱 Currently strengthening my skills in Java, Spring Boot, Spring Security, and modern frontend technologies.
+- 🎯 Passionate about building practical solutions to real-world problems.
 
 ## 💼 Featured Projects
-- 💰 **CashFlow**  
-  *Tech Stack:* Spring Boot | React Native | PostgreSQL | REST API | JWT | Tailwind CSS  
-  *Description:* Developed a full-stack financial management application for tracking income, expenses and transactions.
-   - Designed RESTful APIs using Spring Boot for transaction management and financial analytics.
-   - Implemented authentication and authorization using Spring Security and JWT.
-   - Integrated PostgreSQL with JPA/Hibernate for persistent data management.
-   - Built a responsive Next.js frontend with interactive financial dashboards.
 
-- 🔒 **CommerceFlow**    
-  *Tech Stack:* Spring Boot | PostgreSQL | REST API | Spring Security | Spring Data JPA  
-  *Description:* 
-   - Developed authentication and authorization using Spring Security and JWT.
-   - Implemented custom user authentication using UserDetailsService and DaoAuthenticationProvider.
-   - Configured role-based access control for protected REST API endpoints.
-   - Integrated Spring Data JPA for database persistence and entity management.
-   - Handled token generation and validation with Spring Security&#39;s OAuth2 JWT components.    
+### 💰 CashFlow – Personal Finance Management System
 
-## 🌱 Currently Learning  
-Java Full Stack - Spring AI 
+**Tech Stack:** Java | Spring Boot | Spring Security | JWT | PostgreSQL | Spring Data JPA | Next.js | React | Tailwind CSS
 
-## 📫 Connect With Me  
-[LinkedIn](https://www.linkedin.com/in/aditi-708038339/) | [Portfolio](https://aditi-developer.vercel.app/) | [Email](mailto:aditi07hooda@gmail.com)
+A full-stack personal finance management application designed to help users manage income, expenses, and financial transactions.
+
+- Developed RESTful APIs using Spring Boot for transaction management.
+- Implemented stateless authentication and authorization using Spring Security and JWT.
+- Integrated PostgreSQL with Spring Data JPA and Hibernate for persistent data management.
+- Built a responsive Next.js frontend with interactive financial dashboards.
+- Integrated frontend and backend using REST APIs and Fetch API.
+- Implemented efficient frontend data synchronization using React Query.
+
+### 🔒 CommerceFlow – E-commerce Backend Application
+
+**Tech Stack:** Java | Spring Boot | Spring Security | JWT | PostgreSQL | Spring Data JPA | Hibernate
+
+A backend application focused on secure authentication, role-based authorization, and maintainable REST API development.
+
+- Implemented user authentication using Spring Security.
+- Developed custom authentication using `UserDetailsService` and `DaoAuthenticationProvider`.
+- Secured user credentials using BCrypt password hashing.
+- Configured stateless JWT authentication using Spring Security OAuth2 Resource Server.
+- Implemented JWT generation and validation using `JwtEncoder` and `JwtDecoder`.
+- Configured role-based access control for protected REST API endpoints.
+- Integrated Spring Data JPA and Hibernate for database persistence.
+
+## 🌱 Currently Learning
+
+- Advanced Java and Core Java concepts.
+- Spring Boot and Spring Security.
+- Microservices and System Design.
+- Spring AI.
+- Full Stack Development with React and Java.
+
+## 🛠️ Technical Skills
+
+**Languages:** Java, JavaScript, TypeScript, SQL, C#
+
+**Backend:** Spring Boot, Spring Security, Spring Data JPA, Hibernate, Node.js, REST APIs
+
+**Frontend:** React.js, Next.js, HTML, CSS, Tailwind CSS
+
+**Databases:** PostgreSQL, MySQL
+
+**Tools & Technologies:** Git, GitHub, Maven, Postman, Grafana
+
+## 📫 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/aditi-708038339/)
+- 🌐 [Portfolio](https://aditi-developer.vercel.app/)
+- 📧 [Email](mailto:aditi07hooda@gmail.com)
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
